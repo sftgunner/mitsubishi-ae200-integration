@@ -8,5 +8,6 @@
   "dependencies": [],
   "documentation": "https://github.com/sftgunner/mitsubishi-ae200-integration",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/sftgunner/mitsubishi-ae200-integration/issues"
+  "issue_tracker": "https://github.com/sftgunner/mitsubishi-ae200-integration/issues",
+  "categories": ["climate", "climate.heat_pumps_air_conditioning"]
 }
