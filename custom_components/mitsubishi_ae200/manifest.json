@@ -1,13 +1,13 @@
 {
   "domain": "mitsubishi_ae200",
   "name": "Mitsubishi AE200 HVAC",
+  "categories": ["climate.heat_pumps_air_conditioning"],
   "codeowners": ["@sftgunner"],
-  "version": "1.2.1",
-  "requirements": ["websockets"],
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/sftgunner/mitsubishi-ae200-integration",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/sftgunner/mitsubishi-ae200-integration/issues",
-  "categories": ["climate.heat_pumps_air_conditioning"]
+  "requirements": ["websockets"],
+  "version": "1.2.1"
 }
